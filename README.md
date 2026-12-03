@@ -2,8 +2,8 @@
 e=easy, m=medium, h=hard
 | Mission | Points | Difficulty | Priority |
 |-|-|-|-|
-| 01 DRONE SURVEY | 30 | 20e,10m | ✅,4 |
-| 02 EXPLODING SEEDS | 30 | 20e,10m-h | ✅,3 |
+| 01 DRONE SURVEY | 30 | 20e, 10m | ✅, 4 |
+| 02 EXPLODING SEEDS | 30 | 20e, 10m | ✅, 4 |
 | 03 FLIP THE ROCK | 30 | e | ✅ |
 | 04 LUCKY LEAVES | 30 | e-m but gambling | one leaf 4, more 2|
 | 05 REACHING ROOTS | 20 | 1e, 2m | 5, 3 |
