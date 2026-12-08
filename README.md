@@ -11,7 +11,7 @@ e=easy, m=medium, h=hard
 | 07 HUMONGOUS FUNGUS | 20 | e | 8 |
 | 08 TANGLED | 30 | h | 6 |
 | 09 RESEARCH PLATFORM | 30 | e-m | 7 |
-| 10 FRAGILE MICROHABITATS | 20 | e | 10/✅ |
+| 10 FRAGILE MICROHABITATS | 20 | e | 20/✅ |
 | 11 WINDOW TO THE PAST | 20 | e | 9 |
 | 12 FOREST ELDER | 30 | 20m, 10h | 5, 1 |
 | 13 KEYSTONE SPECIES | 30 | e-m | 8 |
