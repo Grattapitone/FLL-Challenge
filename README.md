@@ -1,5 +1,10 @@
-### Missions
-e=easy, m=medium, h=hard
+# Missions
+### Legend:
+#### Difficulty:
+  [number of points that are] e/m/h; e=easy, m=medium, h=hard
+#### Priority:
+  ✅=Solved; 1=lowest priority; 10=highest priority
+
 | Mission | Points | Difficulty | Priority |
 |-|-|-|-|
 | 01 DRONE SURVEY | 30 | 20e, 10m | ✅, 4 |
