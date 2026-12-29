@@ -12,7 +12,7 @@
 | 03 FLIP THE ROCK | 30 | e | ✅ |
 | 04 LUCKY LEAVES | 30 | e-m but gambling | one leaf 4, more 2|
 | 05 REACHING ROOTS | 20 | 1e, 2m | 5, 3 |
-| 06 LEAFCUTTER FRENZY | 40 | e | 10 |
+| 06 LEAFCUTTER FRENZY | 40 | m | 10 |
 | 07 HUMONGOUS FUNGUS | 20 | e | 8 |
 | 08 TANGLED | 30 | h | 6 |
 | 09 RESEARCH PLATFORM | 30 | e-m | 7 |
