@@ -19,6 +19,6 @@
 | 10 FRAGILE MICROHABITATS | 20 | e | 20/✅ |
 | 11 WINDOW TO THE PAST | 20 | e | 9 |
 | 12 FOREST ELDER | 30 | 20m, 10h | 5, 1 |
-| 13 KEYSTONE SPECIES | 30 | e-m | 8 |
+| 13 KEYSTONE SPECIES | 30 | e-m | ✅ |
 | 14 SEEDS OF RENEWAL | 40 | 20e-m, 20🤷‍♂️ | 6 |
 | 15 BIOCENTRIC ARCHITECTURE | 40 | e | ✅, 8, 8 |
