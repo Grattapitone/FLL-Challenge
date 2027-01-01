@@ -135,6 +135,7 @@ async def main():
     robot.move(75)
     robot.turn(45)
     robot.move(30)
+    motor.run_for_degrees(port.F, -180, 500)
     await motor.run_for_degrees(port.E, 360, 400)
     robot.move(-20)
     robot.turn(-15)
