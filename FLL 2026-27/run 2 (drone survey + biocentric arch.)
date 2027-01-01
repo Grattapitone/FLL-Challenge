@@ -131,7 +131,7 @@ class Robot:
 
 robot = Robot(8.5, 8.1, Pid(1.3, 0, 0), 10, 10, port.B, port.A, 50)
 
-robot.move(100)
+robot.move(90)
 robot.move(-95)
 
 sys.exit(0)
