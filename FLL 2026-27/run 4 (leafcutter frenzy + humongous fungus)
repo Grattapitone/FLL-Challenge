@@ -133,12 +133,14 @@ robot = Robot(8.5, 8.1, Pid(1.3, 0, 0), 10, 10, port.B, port.A, 50)
 
 async def main():
     robot.move(20)
-    robot.turn(-20)
+    robot.turn(-13)
     robot.move(65)
     motor.run_for_degrees(port.A, -90, 200)
     motor.run_for_degrees(port.B, 90, 200)
     await motor.run_for_degrees(port.E, 2600, 200)
-    robot.move(-110)
+    robot.move(-50)
+    robot.turn(-45)
+    robot.move(-60)
 runloop.run(main())
 
 sys.exit(0)
